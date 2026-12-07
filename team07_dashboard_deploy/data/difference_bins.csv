@@ -1,0 +1,13 @@
+comparison,bin,students,total,mean_minutes
+Other screen vs no screen,30+ min less,5,45,23.30954235280231
+Other screen vs no screen,0-30 less,10,45,23.30954235280231
+Other screen vs no screen,0-30 more,13,45,23.30954235280231
+Other screen vs no screen,30+ min more,17,45,23.30954235280231
+Short-form vs no screen,30+ min less,9,33,14.135186497579063
+Short-form vs no screen,0-30 less,5,33,14.135186497579063
+Short-form vs no screen,0-30 more,7,33,14.135186497579063
+Short-form vs no screen,30+ min more,12,33,14.135186497579063
+Short-form vs other screen,30+ min less,9,33,-5.7708878814556135
+Short-form vs other screen,0-30 less,10,33,-5.7708878814556135
+Short-form vs other screen,0-30 more,7,33,-5.7708878814556135
+Short-form vs other screen,30+ min more,7,33,-5.7708878814556135
